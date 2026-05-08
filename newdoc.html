@@ -1,0 +1,111 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>
+    <meta charset="UTF-8"> <!--supports special symbols-->
+    <title>Department of Computer Science </title> 
+</head>
+<body>
+
+    <h1>Department of Computer Science</h1>
+
+    <nav>
+        
+            <a href="#about">About</a> |
+            <a href="#programs">Programs</a> |
+            <a href="#courses">Course</a> |
+            <a href="#media">Media</a> |
+            <a href="#contact">Contact</a>
+       
+    </nav>
+    <hr>
+    <section id="about"> <!--creates a destination-->
+    <h2>About the Department</h2>
+    <p>The Department of Computer Science provides high-quality education and research opportunities in software engineering, <br> artificial intelligence, data science, and networking. We prepare students for modern technological challenges.</p>
+    <div>
+       <img src ="" alt=" "> Department Image<br>
+       Computer Science Department Building
+      </div>
+      <br>
+    <details> <!-- creates a disclouser that can be opened or closed-->
+    <summary>Read More About Our Mission</summary>
+    <p>Our mission is to foster innovation, critical thinking, and problem-solving skills through cutting-edge research and industrial <br> collaboration.</p>
+    </details>
+    <hr>
+    </section>
+    <section id="programs">
+    <h2>Programs Offered</h2>
+    <ol>
+        <li>BSc in Computer Science</li>
+        <li>MSc in Computer Science</li>
+        <li>PhD in Computer Science</li>
+    </ol>
+
+    <h3>Program Duration</h3>
+    <table border="1" >
+        <thead><tr><th>Program</th><th>Duration</th></tr></thead>
+        <tbody>
+            <tr><td>BSc</td><td>4 Years</td></tr>
+            <tr><td>MSc</td><td>2 Years</td></tr>
+            <tr><td>PhD</td><td>3-5 Years</td></tr>
+        </tbody>
+    </table>
+
+   <h3>Enrollment Capacity</h3>
+
+  <p><strong>BSc Program:</strong><meter value="80" min="0" max="100">80%</meter>80%</p>
+  <p><strong>MSc Program:</strong><meter value="60" min="0" max="100">60%</meter>60%</p>
+  <p><strong>PhD Program:</strong><meter value="40" min="0" max="100">40%</meter>40%</p>
+
+    <hr>
+    </section>
+    <section id="courses">
+    <h2>Key Courses</h2>
+    <dl>
+        <dt>Programming Fundamentals</dt>
+        <dd>Introduction to programming concepts and logic building.</dd>
+        <dt>Data Structures</dt>
+        <dd>Study of efficient data organization techniques.</dd>
+        <dt>Database Systems</dt>
+        <dd>Design and management of relational databases.</dd>
+    </dl>
+    <hr>
+    </section>
+    <section id="media">
+    <h2>Department Media</h2>
+    <h3>Introduction Video</h3>
+            <video width="320" height="240" controls>
+            </video>
+
+    <h3>Department Podcast</h3>
+    <audio controls>
+            </audio>
+
+
+    <h3>Virtual Tour (YouTube)</h3>
+    <iframe width="420" height="235"></iframe>
+    </section>
+    <hr>
+    <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="program">Select Program:</label><br>
+        <select id="program" name="program">
+            <option value="BSc" selected>BSc ✓</option>
+            <option value="MSc">MSc</option>
+            <option value="PhD">PhD</option>
+        </select><br><br>
+        <label for="msg">Message:</label><br>
+        <textarea id="msg" name="message" rows="4" cols="40"></textarea><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    </section>
+    <hr>
+    <footer>
+        <p>&copy;2026 Department of Computer Science |<a href="#"> info@csdept.com</a></p>
+    </footer>
+</body>
+</html>
